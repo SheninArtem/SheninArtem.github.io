@@ -1,0 +1,435 @@
+/* manrope fonts */
+@font-face {
+    font-family: 'Manrope';
+    src: url('Manrope-Bold.eot');
+    src: local('Manrope Bold'), local('Manrope-Bold'),
+        url('../fonts/manrope/Manrope-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/manrope/Manrope-Bold.woff2') format('woff2'),
+        url('../fonts/manrope/Manrope-Bold.woff') format('woff'),
+        url('../fonts/manrope/Manrope-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('Manrope-Semibold.eot');
+    src: local('Manrope Semibold'), local('Manrope-Semibold'),
+        url('../fonts/manrope/Manrope-Semibold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/manrope/Manrope-Semibold.woff2') format('woff2'),
+        url('../fonts/manrope/Manrope-Semibold.woff') format('woff'),
+        url('../fonts/manrope/Manrope-Semibold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('Manrope-Regular.eot');
+    src: local('Manrope Regular'), local('Manrope-Regular'),
+        url('../fonts/manrope/Manrope-Regular.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/manrope/Manrope-Regular.woff2') format('woff2'),
+        url('../fonts/manrope/Manrope-Regular.woff') format('woff'),
+        url('../fonts/manrope/Manrope-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('Manrope-Light.eot');
+    src: local('Manrope Light'), local('Manrope-Light'),
+        url('../fonts/manrope/Manrope-Light.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/manrope/Manrope-Light.woff2') format('woff2'),
+        url('../fonts/manrope/Manrope-Light.woff') format('woff'),
+        url('../fonts/manrope/Manrope-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('Manrope-Thin.eot');
+    src: local('Manrope Thin'), local('Manrope-Thin'),
+        url('../fonts/manrope/Manrope-Thin.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/manrope/Manrope-Thin.woff2') format('woff2'),
+        url('../fonts/manrope/Manrope-Thin.woff') format('woff'),
+        url('../fonts/manrope/Manrope-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('Manrope-Medium.eot');
+    src: local('Manrope Medium'), local('Manrope-Medium'),
+        url('../fonts/manrope/Manrope-Medium.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/manrope/Manrope-Medium.woff2') format('woff2'),
+        url('../fonts/manrope/Manrope-Medium.woff') format('woff'),
+        url('../fonts/manrope/Manrope-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('Manrope-ExtraBold.eot');
+    src: local('Manrope ExtraBold'), local('Manrope-ExtraBold'),
+        url('../fonts/manrope/Manrope-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/manrope/Manrope-ExtraBold.woff2') format('woff2'),
+        url('../fonts/manrope/Manrope-ExtraBold.woff') format('woff'),
+        url('../fonts/manrope/Manrope-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* velo-fonts */
+
+@font-face {
+    font-family: 'Velo Sans Display';
+    src: url('VeloSansDisplay-Medium.eot');
+    src: local('Velo Sans Display Medium'), local('VeloSansDisplay-Medium'),
+        url('../fonts/vela/VeloSansDisplay-Medium.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/vela/VeloSansDisplay-Medium.woff2') format('woff2'),
+        url('../fonts/vela/VeloSansDisplay-Medium.woff') format('woff'),
+        url('../fonts/vela/VeloSansDisplay-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Velo Sans Display';
+    src: url('VeloSansDisplay-Black.eot');
+    src: local('Velo Sans Display Black'), local('VeloSansDisplay-Black'),
+        url('../fonts/vela/VeloSansDisplay-Black.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/vela/VeloSansDisplay-Black.woff2') format('woff2'),
+        url('../fonts/vela/VeloSansDisplay-Black.woff') format('woff'),
+        url('../fonts/vela/VeloSansDisplay-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: 'Velo Sans Text';
+    src: url('VeloSansText.eot');
+    src: local('Velo Sans Text'), local('VeloSansText'),
+        url('../fonts/vela/VeloSansText.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/vela/VeloSansText.woff2') format('woff2'),
+        url('../fonts/vela/VeloSansText.woff') format('woff'),
+        url('../fonts/vela/VeloSansText.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+@font-face {
+    font-family: 'Velo Sans Display';
+    src: url('VeloSansDisplay.eot');
+    src: local('Velo Sans Display'), local('VeloSansDisplay'),
+        url('../fonts/vela/VeloSansDisplay.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/vela/VeloSansDisplay.woff2') format('woff2'),
+        url('../fonts/vela/VeloSansDisplay.woff') format('woff'),
+        url('../fonts/vela/VeloSansDisplay.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Velo Sans Display';
+    src: url('VeloSansDisplay-Bold.eot');
+    src: local('Velo Sans Display Bold'), local('VeloSansDisplay-Bold'),
+        url('../fonts/vela/VeloSansDisplay-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/vela/VeloSansDisplay-Bold.woff2') format('woff2'),
+        url('../fonts/vela/VeloSansDisplay-Bold.woff') format('woff'),
+        url('../fonts/vela/VeloSansDisplay-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: 'Velo Sans Text';
+    src: url('VeloSansText-Bold.eot');
+    src: local('Velo Sans Text Bold'), local('VeloSansText-Bold'),
+        url('../fonts/vela/VeloSansText-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/vela/VeloSansText-Bold.woff2') format('woff2'),
+        url('../fonts/vela/VeloSansText-Bold.woff') format('woff'),
+        url('../fonts/vela/VeloSansText-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+
+}
+
+@font-face {
+    font-family: 'Velo Sans Display';
+    src: url('VeloSansDisplay-Light.eot');
+    src: local('Velo Sans Display Light'), local('VeloSansDisplay-Light'),
+        url('../fonts/vela/VeloSansDisplay-Light.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/vela/VeloSansDisplay-Light.woff2') format('woff2'),
+        url('../fonts/vela/VeloSansDisplay-Light.woff') format('woff'),
+        url('../fonts/vela/VeloSansDisplay-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Velo Sans Display';
+    src: url('VeloSansDisplay-Thin.eot');
+    src: local('Velo Sans Display Thin'), local('VeloSansDisplay-Thin'),
+        url('../fonts/vela/VeloSansDisplay-Thin.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/vela/VeloSansDisplay-Thin.woff2') format('woff2'),
+        url('../fonts/vela/VeloSansDisplay-Thin.woff') format('woff'),
+        url('../fonts/vela/VeloSansDisplay-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+html {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    background-image: url('../images/banner.jpg');
+    background-repeat: no-repeat;
+    object-fit: fill;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    min-height: 100%;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    scroll-behavior: smooth;
+    margin: 0;
+    overflow-x: hidden;
+    min-width: 320px;
+    font-family: 'Manrope', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+}
+
+.special-for-banner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+}
+
+/* glob */
+.btn-reset {
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    outline: none;
+}
+
+.list-reset {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.flex {
+    display: flex;
+}
+
+.container {
+    max-width: 1188px;
+    padding: 0 10px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.none {
+    display: none;
+}
+
+
+/* header */
+
+.header__container {
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 43px;
+    margin-bottom: 142px;
+    position: relative;
+}
+
+
+.header__logo {
+    font-style: normal;
+    font-weight: 800;
+    font-size: 22px;
+    line-height: 30px;
+    color: #FFFFFF;
+}
+
+.header__contact {
+    font-style: normal;
+    font-weight: 800;
+    font-size: 22px;
+    line-height: 30px;
+    color: #FFFFFF;
+}
+
+.header__burger {
+    cursor: pointer;
+}
+
+.header__nav {
+    background: rgba(0, 0, 0, 0.9);
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    /* bottom: 0; */
+    display: flex;
+    align-self: center;
+    justify-content: space-around;
+    transform: translate(0, -150%);
+    transition: transform 0.3s ease-in-out;
+}
+
+.open {
+    transform: translate(0, 0);
+}
+
+.header__list {
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+}
+
+.header__item:not(:last-child) {
+    margin-right: 10px;
+}
+
+.header__link {
+    font-style: normal;
+    font-weight: 800;
+    font-size: 22px;
+    line-height: 30px;
+    color: #FFFFFF;
+}
+
+/* main */
+
+.base__title {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 45px;
+    line-height: 120%;
+    color: #FFFFFF;
+    max-width: 686px;
+    margin: 0;
+    margin-bottom: 56px;
+}
+
+.base__descr {
+    font-family: 'Velo Sans Text', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 140%;
+    color: #FFFFFF;
+    max-width: 260px;
+    margin: 0;
+    margin-bottom: 56px;
+}
+
+.base__btn {
+    font-family: 'Velo Sans Text', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 140%;
+    color: #2E2E2E;
+    width: 246px;
+    height: 56px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFFFFF;
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+.base__btn:hover {
+    background-color: #2E2E2E;
+    color: #fff;
+}
+
+/* footer */
+
+.footer {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 751px;
+    background: #EFEFEF;
+}
+
+.footer__block-descr {
+    padding: 28px 60px 24px 32px;
+}
+
+.footer__descr {
+    font-family: 'Velo Sans Text', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 28px;
+    color: #2E2E2E;
+    margin: 0;
+    margin-bottom: 17px;
+    transition: display 0.3s ease-in-out;
+    opacity: 1;
+}
+
+.footer__arrow-prev {
+    margin-right: 11px;
+}
+
+.arrow {
+    cursor: pointer;
+}
+
+.list-contact {
+    display: none;
+}
